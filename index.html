@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub-Zero Appliance Repair Guide: Refrigerators, Wine Coolers &amp; Cooling Care</title>
+    <meta name="description" content="Complete guide to sub-zero appliance repair in Orange County. Learn about dual refrigeration, warm compartments, condenser coil cleaning, and sealed system care.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Same Folder Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        :root {
+            --header-bg: #111827;
+            --topbar-bg: #0b101b;
+            --accent-color: #d97706;
+            --accent-hover: #b45309;
+            --soft-bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+            --note-bg: #fffbeb;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.78;
+            color: var(--text-dark);
+            background-color: var(--soft-bg);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 1. TOP BAR */
+        .top-bar {
+            background-color: var(--topbar-bg);
+            color: #cbd5e1;
+            font-size: 0.85rem;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .top-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* 2. HEADER (logo.png) */
+        header {
+            background-color: var(--header-bg);
+            color: #ffffff;
+            padding: 14px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .site-logo {
+            height: 44px;
+            width: auto;
+            max-width: 210px;
+            object-fit: contain;
+            display: block;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            font-size: 0.94rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 10px 22px;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 0.93rem;
+            transition: background-color 0.2s;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* 3. TOP FEATURE BANNER */
+        .page-banner {
+            background: linear-gradient(120deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            padding: 52px 0;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        .banner-label {
+            display: inline-block;
+            color: #fbbf24;
+            font-size: 0.84rem;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-banner h1 {
+            font-size: 2.35rem;
+            line-height: 1.22;
+            max-width: 860px;
+            margin-bottom: 14px;
+        }
+
+        .page-banner p {
+            color: #cbd5e1;
+            max-width: 730px;
+            font-size: 1.05rem;
+            margin-bottom: 24px;
+        }
+
+        .spec-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .spec-badge {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.86rem;
+            color: #e2e8f0;
+        }
+
+        /* 4. LEFT SIDEBAR + RIGHT ARTICLE GRID */
+        .layout-grid {
+            display: grid;
+            grid-template-columns: minmax(250px, 1fr) minmax(0, 2.4fr);
+            gap: 34px;
+            padding: 46px 0 70px;
+            align-items: start;
+        }
+
+        aside.left-nav {
+            position: sticky;
+            top: 90px;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .nav-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 22px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        }
+
+        .nav-box h3 {
+            font-size: 1.05rem;
+            color: var(--header-bg);
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .chapter-list {
+            list-style: none;
+        }
+
+        .chapter-list li {
+            margin-bottom: 10px;
+            font-size: 0.92rem;
+        }
+
+        .chapter-list a {
+            color: var(--text-muted);
+            transition: color 0.2s;
+            display: block;
+        }
+
+        .chapter-list a:hover {
+            color: var(--accent-color);
+        }
+
+        .promo-box {
+            background: var(--header-bg);
+            color: #ffffff;
+            border-radius: 10px;
+            padding: 24px;
+        }
+
+        .promo-box h3 {
+            font-size: 1.12rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .promo-box p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            margin-bottom: 14px;
+        }
+
+        .promo-box ul {
+            list-style: none;
+            font-size: 0.89rem;
+            color: #e2e8f0;
+            margin-bottom: 18px;
+        }
+
+        .promo-box li {
+            margin-bottom: 6px;
+        }
+
+        .promo-box li::before {
+            content: "✓ ";
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .promo-box .btn {
+            width: 100%;
+        }
+
+        /* ARTICLE BODY */
+        article {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 42px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        article h2 {
+            font-size: 1.58rem;
+            color: var(--header-bg);
+            margin: 36px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        article h2:first-of-type {
+            margin-top: 24px;
+        }
+
+        article h3 {
+            font-size: 1.18rem;
+            color: var(--text-dark);
+            margin: 22px 0 8px;
+        }
+
+        article p {
+            color: var(--text-muted);
+            margin-bottom: 18px;
+            font-size: 1.02rem;
+        }
+
+        article ul, article ol {
+            margin: 12px 0 20px 24px;
+            color: var(--text-muted);
+        }
+
+        article li {
+            margin-bottom: 10px;
+        }
+
+        .text-link {
+            color: var(--accent-color);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .text-link:hover {
+            color: var(--accent-hover);
+        }
+
+        /* 3-COLUMN APPLIANCE CATEGORIES */
+        .unit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin: 22px 0 28px;
+        }
+
+        .unit-card {
+            background: var(--soft-bg);
+            border: 1px solid var(--border-color);
+            border-top: 3px solid var(--accent-color);
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .unit-card h4 {
+            color: var(--header-bg);
+            font-size: 1.04rem;
+            margin-bottom: 6px;
+        }
+
+        .unit-card p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* CALLOUT NOTE */
+        .note-box {
+            background-color: var(--note-bg);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+            margin: 26px 0;
+        }
+
+        .note-box strong {
+            color: var(--header-bg);
+            display: block;
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+
+        .note-box p {
+            margin-bottom: 0;
+            font-size: 0.96rem;
+        }
+
+        /* DIAGNOSTIC TABLE */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 24px 0 28px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.94rem;
+        }
+
+        th {
+            background-color: var(--header-bg);
+            color: #ffffff;
+            text-align: left;
+            padding: 12px 15px;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f8fafc;
+        }
+
+        /* FAQ ITEMS */
+        .faq-item {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px 22px;
+            margin-bottom: 14px;
+        }
+
+        .faq-item h4 {
+            color: var(--header-bg);
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+
+        .faq-item p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        /* BOTTOM CTA */
+        .bottom-cta {
+            background: linear-gradient(135deg, var(--header-bg), #1e293b);
+            color: #ffffff;
+            padding: 32px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 34px;
+        }
+
+        .bottom-cta h3 {
+            color: #ffffff;
+            margin-top: 0;
+            font-size: 1.42rem;
+            margin-bottom: 10px;
+        }
+
+        .bottom-cta p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        /* FOOTER (logo.png) */
+        footer {
+            background-color: var(--topbar-bg);
+            color: #cbd5e1;
+            padding: 55px 0 25px;
+            font-size: 0.92rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 35px;
+            margin-bottom: 35px;
+        }
+
+        .footer-logo {
+            height: 40px;
+            width: auto;
+            margin-bottom: 14px;
+            display: block;
+            object-fit: contain;
+        }
+
+        .footer-col h4 {
+            color: #ffffff;
+            font-size: 1.08rem;
+            margin-bottom: 14px;
+        }
+
+        .footer-col p {
+            color: #94a3b8;
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 9px;
+        }
+
+        .footer-col ul a {
+            color: #94a3b8;
+            transition: color 0.2s;
+        }
+
+        .footer-col ul a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.84rem;
+            color: #64748b;
+        }
+
+        @media (max-width: 900px) {
+            .layout-grid {
+                grid-template-columns: 1fr;
+            }
+            aside.left-nav {
+                position: static;
+            }
+            article {
+                padding: 28px 20px;
+            }
+            .page-banner h1 {
+                font-size: 1.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div>Serving All of Orange County, CA &bull; Luxury Refrigeration Specialists</div>
+            <div>Mon – Sat: 7:00 AM – 8:00 PM &bull; (657) 333-5237</div>
+        </div>
+    </div>
+
+    <!-- HEADER (Uses logo.png from same folder) -->
+    <header>
+        <div class="container header-inner">
+            <a href="https://davissubzerorepair.com/">
+                <img src="logo.png" alt="Davis Sub-Zero Appliance Repair Logo" class="site-logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#dual-cooling">Dual System</a></li>
+                    <li><a href="#common-issues">Warning Signs</a></li>
+                    <li><a href="#diagnostic-table">Diagnostics</a></li>
+                    <li><a href="#maintenance">Maintenance</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                </ul>
+            </nav>
+            <a href="https://davissubzerorepair.com/" class="btn">Schedule Service</a>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="banner-label">Luxury Refrigeration Guide &bull; Orange County</span>
+            <h1>Sub-Zero Appliance Repair: Protecting Dual Refrigeration, Wine Storage, and Built-In Units</h1>
+            <p>
+                Everything homeowners need to know about Sub-Zero cooling architecture, common warning signs, condenser coil care, and preserving twenty-plus years of food-preservation performance.
+            </p>
+            <div class="spec-badges">
+                <span class="spec-badge">Built-In &amp; Integrated Columns</span>
+                <span class="spec-badge">Wine Coolers &amp; Drawers</span>
+                <span class="spec-badge">OEM-Grade Components</span>
+                <span class="spec-badge">1-Year Parts &amp; Labor Warranty</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEFT STICKY NAV + RIGHT ARTICLE -->
+    <div class="container layout-grid">
+
+        <!-- LEFT STICKY COLUMN -->
+        <aside class="left-nav">
+            <div class="nav-box">
+                <h3>Article Chapters</h3>
+                <ul class="chapter-list">
+                    <li>&rsaquo; <a href="#dual-cooling">Sub-Zero Systems Covered</a></li>
+                    <li>&rsaquo; <a href="#common-issues">7 Common Warning Signs</a></li>
+                    <li>&rsaquo; <a href="#diagnostic-table">Quick Diagnostic Matrix</a></li>
+                    <li>&rsaquo; <a href="#maintenance">Condenser &amp; Gasket Care</a></li>
+                    <li>&rsaquo; <a href="#repair-value">Repair vs. Replacement</a></li>
+                    <li>&rsaquo; <a href="#faq">Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+
+            <div class="promo-box">
+                <h3>Need Sub-Zero Service?</h3>
+                <p>Same-day and next-day appointments across Irvine, Newport Beach, Laguna Beach, Anaheim Hills, and all of Orange County.</p>
+                <ul>
+                    <li>Refrigerators &amp; Freezers</li>
+                    <li>Wine Coolers &amp; Ice Makers</li>
+                    <li>Upfront Repair Estimates</li>
+                    <li>1-Year Warranty Protection</li>
+                </ul>
+                <a href="https://davissubzerorepair.com/" class="btn">Book Repair Online</a>
+            </div>
+        </aside>
+
+        <!-- RIGHT ARTICLE COLUMN (1,000+ WORDS) -->
+        <article>
+            <p>
+                Sub-Zero refrigerators and wine storage systems sit at the heart of luxury residential kitchens for good reason. Engineered for long-term food preservation, tight temperature stability, and seamless integration into custom cabinetry, these appliances frequently remain in active service for twenty years or longer. Unlike standard freestanding refrigerators that circulate shared air between the freezer and fresh-food sections, Sub-Zero’s signature dual-refrigeration design relies on independent cooling circuits, precision sensors, and heavy-duty compressors. When temperatures begin drifting or unfamiliar noises emerge, scheduling timely <a href="https://davissubzerorepair.com/" class="text-link">sub-zero appliance repair</a> prevents food spoilage and protects costly sealed-system hardware from permanent strain.
+            </p>
+            <p>
+                Because built-in Sub-Zero units weigh hundreds of pounds and fit within exact custom cabinet tolerances, diagnosing and repairing them demands specialized training. Below is a clear overview of the appliances covered under Sub-Zero service, the mechanical failures technicians encounter most often, and simple maintenance habits that keep your refrigerator running quietly year-round.
+            </p>
+
+            <h2 id="dual-cooling">Sub-Zero Appliances That Benefit From Specialized Care</h2>
+            <p>
+                While classic top-compressor built-in refrigerators are the brand’s most recognizable silhouette, modern Orange County kitchens feature a full family of Sub-Zero preservation units:
+            </p>
+
+            <div class="unit-grid">
+                <div class="unit-card">
+                    <h4>Built-In &amp; Column Refrigerators</h4>
+                    <p>Top-mounted and integrated columns featuring dual compressors, separate evaporators, air purification systems, and flush custom panels.</p>
+                </div>
+                <div class="unit-card">
+                    <h4>Sub-Zero Wine Coolers</h4>
+                    <p>Dual-zone storage cabinets engineered to maintain steady humidity, UV-shielded glass doors, and low-vibration compressor operation.</p>
+                </div>
+                <div class="unit-card">
+                    <h4>Undercounter Drawers &amp; Ice Makers</h4>
+                    <p>Compact refrigerator drawers, beverage centers, and built-in ice machines requiring clean water lines, tight gaskets, and responsive fans.</p>
+                </div>
+            </div>
+
+            <p>
+                In every one of these configurations, fresh air and freezer air stay separated. That separation keeps produce crisp with higher humidity while preventing freezer odors from migrating into milk or delicate cheeses—meaning a problem in one compartment often points to a distinct compressor, evaporator fan, or thermistor rather than the entire appliance failing at once.
+            </p>
+
+            <h2 id="common-issues">7 Common Warning Signs Requiring Sub-Zero Appliance Repair</h2>
+            <p>
+                Most Sub-Zero cooling emergencies give off subtle alerts days or weeks before temperatures climb into unsafe territory. Recognizing these seven early clues allows you to act before groceries or fine wines are compromised.
+            </p>
+
+            <h3>1. Fresh Food Section Warm While Freezer Stays Frozen</h3>
+            <p>
+                Thanks to Sub-Zero’s dual-cooling layout, it is quite common for the freezer to hold zero degrees while the refrigerator section creeps above 45°F. Typical causes include a stalled evaporator fan motor, ice buildup blocking airflow behind the rear panel, a drifting refrigerator thermistor, or low refrigerant charge inside the fresh-food sealed system.
+            </p>
+
+            <h3>2. Frost Buildup on Freezer Walls or Drawers</h3>
+            <p>
+                Thin frost sheets or icy snow collecting along freezer baskets usually signal a defrost system fault or warm kitchen air sneaking past a worn door seal. When a defrost heater, defrost terminator, or control relay stops cycling properly, ice steadily chokes the evaporator coil until airflow drops off completely.
+            </p>
+
+            <h3>3. Compressor Running Continuously or Cycling Too Often</h3>
+            <p>
+                If you hear the compressor humming nonstop—or Notice the upper grille feeling noticeably warm—dust-packed condenser coils are frequently to blame. When lint, pet hair, and kitchen dust blanket the condenser fins, heat cannot escape into the room. Left unchecked, overheating stresses the compressor windings and start relay, turning a simple service visit into an expensive sealed-system repair.
+            </p>
+
+            <h3>4. Water Pooling Under Crisper Drawers or on the Floor</h3>
+            <p>
+                Puddles beneath produce drawers or dripping down the front kickplate commonly stem from a frozen or clogged defrost drain tube. During normal defrost cycles, melted frost drains down into an evaporation pan near the base. If food crumbs or algae plug that narrow tube, water backs up into the cabinet or spills onto hardwood flooring.
+            </p>
+
+            <h3>5. Faulty Ice Maker or Weak Water Dispenser Flow</h3>
+            <p>
+                When ice production slows to a trickle, cubes freeze into hollow shells, or water leaks inside the ice bin, technicians check the water inlet valve, ice maker mold thermostat, fill tube heater, and household water filter housing. Replacing an aging inlet valve quickly stops concealed drips before they warp surrounding millwork.
+            </p>
+
+            <h3>6. Wine Cooler Temperature Swings or Excessive Vibration</h3>
+            <p>
+                Fine wine depends on steady temperatures and minimal vibration. If a Sub-Zero wine cooler struggles to hold dual-zone setpoints, flashes temperature warnings, or rattles loudly when the compressor engages, worn motor mounts, faulty thermistors, or condenser fan failure may be interfering with stable storage conditions.
+            </p>
+
+            <h3>7. Control Panel Error Alerts or Flashing Service Icons</h3>
+            <p>
+                Modern Sub-Zero displays feature diagnostic service indicators—such as a flashing wrench or vacuum icon—designed to alert owners when temperatures fall outside limits or condenser cleaning is overdue. Scheduling <a href="https://davissubzerorepair.com/" class="text-link">sub-zero appliance repair</a> when those alerts first appear helps pinpoint failing sensors or control boards early.
+            </p>
+
+            <h2 id="diagnostic-table">Quick Sub-Zero Symptom &amp; Diagnostic Matrix</h2>
+            <p>
+                Use this reference chart to identify likely causes and determine safe checks before calling a technician:
+            </p>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Observed Symptom</th>
+                            <th>Likely Component Involved</th>
+                            <th>Recommended Next Step</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Unit warm &amp; upper grille hot</td>
+                            <td>Dust-clogged condenser coils or stalled condenser fan</td>
+                            <td>Vacuum condenser fins safely; book inspection if fan isn’t spinning</td>
+                        </tr>
+                        <tr>
+                            <td>Fridge warm, freezer normal</td>
+                            <td>Refrigerator evaporator fan, thermistor, or sealed system</td>
+                            <td>Verify vents aren’t blocked by containers; schedule diagnostic</td>
+                        </tr>
+                        <tr>
+                            <td>Condensation along door edge</td>
+                            <td>Torn or flattened magnetic door gasket, misaligned hinge</td>
+                            <td>Wipe seal clean; have worn gasket replaced to stop air leaks</td>
+                        </tr>
+                        <tr>
+                            <td>Clicking sound every few minutes</td>
+                            <td>Compressor start relay or failing compressor</td>
+                            <td>Schedule immediate service to avoid overheating electronics</td>
+                        </tr>
+                        <tr>
+                            <td>No ice or leaking ice tray</td>
+                            <td>Water inlet valve, clogged filter, or ice maker module</td>
+                            <td>Replace expired water filter; call tech if valve leaks or stalls</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="maintenance">Two Simple Maintenance Habits That Prevent Major Repairs</h2>
+
+            <div class="note-box">
+                <strong>Clean Your Condenser Coils Every 6 to 12 Months</strong>
+                <p>
+                    Sub-Zero recommends vacuuming the condenser coils—located behind the upper flip-up grille on most built-in models—once or twice a year (and more often in homes with shedding pets). Always switch power off at the unit’s power button or breaker before gently brushing and vacuuming dust upward and downward along the fins without bending them.
+                </p>
+            </div>
+
+            <p>
+                In addition to condenser cleaning, inspect your magnetic door gaskets every few months. Wipe away sticky spills with warm water and mild dish soap, and perform the simple "dollar bill test"—closing the door on a slip of paper at several points along the perimeter. If the paper slides out with zero resistance, the gasket has lost elasticity and is forcing your compressors to work overtime.
+            </p>
+
+            <h2 id="repair-value">Why Repairing a Sub-Zero Beats Replacing It</h2>
+            <p>
+                When a standard retail refrigerator fails after eight years, replacement is often the only sensible option. Sub-Zero units sit in a completely different category. Built-in models are tailored to custom cabinetry dimensions, matching wood overlays, and heavy electrical rough-ins. Replacing a $10,000+ built-in refrigerator often requires cabinetry modifications alongside the price of a new unit.
+            </p>
+            <p>
+                In contrast, replacing a condenser fan, evaporator motor, thermistor, door gasket, defrost heater, or even a compressor restores decades-long reliability at a fraction of replacement cost. That is why Orange County homeowners consistently rely on experienced <a href="https://davissubzerorepair.com/" class="text-link">sub-zero appliance repair</a> whenever cooling performance dips.
+            </p>
+
+            <h2 id="faq">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h4>How long do Sub-Zero refrigerators typically last?</h4>
+                <p>
+                    With routine condenser coil cleaning and timely replacement of wear items like gaskets, fan motors, and sensors, Sub-Zero refrigerators commonly last 20 years or longer.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Why is the vacuum or wrench icon flashing on my Sub-Zero display?</h4>
+                <p>
+                    On many models, a flashing icon reminds you to clean dusty condenser coils or indicates that a thermistor, defrost circuit, or cooling zone recorded a fault. Cleaning the coils or booking a diagnostic check clears the root cause safely.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Do you service Sub-Zero wine coolers and undercounter drawers as well?</h4>
+                <p>
+                    Yes. Davis Sub-Zero Appliance Repair services built-in refrigerators, freezers, wine storage units, ice makers, and undercounter drawers across Orange County with a 1-year parts and labor warranty.
+                </p>
+            </div>
+
+            <div class="bottom-cta">
+                <h3>Schedule Sub-Zero Appliance Repair in Orange County</h3>
+                <p>
+                    Serving Irvine, Newport Beach, Laguna Beach, Anaheim Hills, Huntington Beach, Tustin, and Mission Viejo with OEM-grade parts and transparent upfront estimates.
+                </p>
+                <a href="https://davissubzerorepair.com/" class="btn">Book Sub-Zero Service</a>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- FOOTER (Uses logo.png from same folder) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="Davis Sub-Zero Appliance Repair" class="footer-logo">
+                    <p>
+                        The gold standard in luxury appliance restoration across Orange County. Specialized service for Sub-Zero, Wolf, and Cove systems.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Specialized Services</h4>
+                    <ul>
+                        <li><a href="https://davissubzerorepair.com/">Sub-Zero Appliance Repair</a></li>
+                        <li><a href="https://davissubzerorepair.com/services/wolf-range-repair/">Wolf Range Repair</a></li>
+                        <li><a href="https://davissubzerorepair.com/services/wolf-built-in-freestanding-grill-repair/">Wolf Grill Repair</a></li>
+                        <li><a href="https://davissubzerorepair.com/">Cove Dishwasher Repair</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <p>Phone: (657) 333-5237</p>
+                    <p>Email: davisappliancerepairs@gmail.com</p>
+                    <p>Address: 3442 E White Chapel Ct Unit C, Orange, CA 92869</p>
+                    <p>Hours: Mon – Sat, 7:00 AM – 8:00 PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 Davis Sub-Zero Appliance Repair. All rights reserved.</div>
+                <div>Disclaimer: Independent appliance repair company; not affiliated with or endorsed by Sub-Zero Group, Inc., Wolf, or Cove.</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
